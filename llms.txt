@@ -1,0 +1,19 @@
+# ANYAOGU C. ZABDIEL — CV
+
+> Frontend Developer & Graphics Designer in F.C.T, Abuja, Nigeria.
+
+- Portfolio: https://zabdiel.tech/
+- CV: https://zabdiel.cv/
+- GitHub: https://github.com/fwesh001
+- Email: hello@zabdiel.cv
+
+## Selected work
+- NJPST: https://njpst.org
+- ResultApp: https://resultapp.org
+- dwellNG: https://nasarawa-property-platform.vercel.app
+- Tally Pay: https://tally-pay-five.vercel.app
+- VOXY: https://voxyvoice.vercel.app
+
+## Achievements
+- JCI Nigeria Global Digital Economy Hackathon, 1st Runner Up (Team BlockX / VOXY), Oct 2026
+- GDG OAU Builders Jam 2026, Certificate of Participation (Team Tally pay)
